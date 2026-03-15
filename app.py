@@ -2,8 +2,6 @@ import streamlit as st
 import pdfplumber
 from skills import skills_list
 
-
-# ---------- PAGE SETTINGS ----------
 st.set_page_config(page_title="AI Resume Analyzer", page_icon="📄", layout="wide")
 
 
